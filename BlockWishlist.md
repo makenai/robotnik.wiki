@@ -40,10 +40,14 @@ This could be built on [Temporal](https://github.com/rwaldron/temporal) to defin
 
 ## [Piezo](https://github.com/rwaldron/johnny-five/wiki/Piezo)
 
-This could be so much fun! I'm imaging robots playing little victory songs. The notes could be in a string friendlt format with oldschool fun connotations like [RTTTL](http://en.wikipedia.org/wiki/Ring_Tone_Transfer_Language) 
+This could be so much fun! I'm imaging robots playing little victory songs. The notes could be in a string friendly format with oldschool fun connotations like [RTTTL](http://en.wikipedia.org/wiki/Ring_Tone_Transfer_Language) 
 
 * piezo plays $notes
 
 ## Proximity Sensor
 
+* when $distance away {} otherwise {}
+
 ## Gyro
+
+* when $degrees on the [ X | Y | Z ] axis {}
