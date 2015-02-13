@@ -4,15 +4,16 @@ See also:
 * [Johnny-Five Docs](https://github.com/rwaldron/johnny-five/wiki) for list of supported components
 * [Defining Blocks](https://developers.google.com/blockly/custom-blocks/defining-blocks) to learn how Blockly blocks are made
 
-The convention I'll use is `[ name ]` to represent a variable field, and `{ }` to represent a nested code block.
+The convention I'll use is `$name` to represent a user input variable, `[ option | option | option ]` to represent a dropdown field, and `{ }` to represent a nested code block.
 
 For example:
 
-![annotated block](http://makenai.github.io/robotnik/assets/block-example.png)
+![annotated block](http://makenai.github.io/robotnik/assets/block-example-1.png)
+`while [ red | green | blue ] button is pressed { } otherwise { }`
 
-Would be described as:
+![annotated block](http://makenai.github.io/robotnik/assets/block-example-2.png)
+`when $distance cm away { } otherwise { }`
 
-`while [ color ] button is pressed { } otherwise { }`
 
 ## Timer
 
@@ -22,7 +23,7 @@ This could be built on [Temporal](https://github.com/rwaldron/temporal) to defin
 
 ## Servo
 
-* motor [ id ] goes [ forward ]
+* motor [ id ] goes [ direction ]
 
 ## Continuous Servo
 
