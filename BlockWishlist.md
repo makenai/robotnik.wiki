@@ -4,7 +4,15 @@ See also:
 * [Johnny-Five Docs](https://github.com/rwaldron/johnny-five/wiki) for list of supported components
 * [Defining Blocks](https://developers.google.com/blockly/custom-blocks/defining-blocks) to learn how Blockly blocks are made
 
-The convention I'll use is [ name ] to represent a variable field, and { } to represent a nested code block.
+The convention I'll use is `[ name ]` to represent a variable field, and `{ }` to represent a nested code block.
+
+For example:
+
+![annotated block](http://makenai.github.io/robotnik/assets/block-example.png)
+
+Would be described as:
+
+`while [ color ] button is pressed { } otherwise { }`
 
 ## Timer
 
