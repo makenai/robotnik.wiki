@@ -23,15 +23,26 @@ This could be built on [Temporal](https://github.com/rwaldron/temporal) to defin
 
 ## Servo
 
-* motor [ id ] goes [ direction ]
+* motor [ id ] goes [ direction ] at $speed
 
 ## Continuous Servo
 
+* motor [ id ] goes to position $degrees
+
 ## Button
+
+* button [ id ] is pressed { } otherwise { }
 
 ## LED
 
-## Piezo
+* led [ id ] goes on
+* led [ id ] goes off
+
+## [Piezo](https://github.com/rwaldron/johnny-five/wiki/Piezo)
+
+This could be so much fun! I'm imaging robots playing little victory songs.
+
+* piezo plays $notes
 
 ## Proximity Sensor
 
