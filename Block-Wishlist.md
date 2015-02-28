@@ -19,7 +19,7 @@ For example:
 
 This could be built on [Temporal](https://github.com/rwaldron/temporal) to define timed tasks in a generic way.
 
-* For [ seconds ] seconds, do { } then { }.
+* For $seconds seconds, do { } then { }.
 
 ## Continuous Servo
 
@@ -35,19 +35,23 @@ This could be built on [Temporal](https://github.com/rwaldron/temporal) to defin
 
 ## LED
 
-* led [ id ] goes on
-* led [ id ] goes off
+* led [ id ] goes [ on | off ]
+
 
 ## [Piezo](https://github.com/rwaldron/johnny-five/wiki/Piezo)
 
 This could be so much fun! I'm imaging robots playing little victory songs. The notes could be in a string friendly format with oldschool fun connotations like [RTTTL](http://en.wikipedia.org/wiki/Ring_Tone_Transfer_Language) 
 
+Are we assuming only one proximity sensor? Or do we need [id]?
+
 * piezo plays $notes
 
 ## Proximity Sensor
+Are we assuming only one proximity sensor? Or do we need [id]?
 
 * when $distance away {} otherwise {}
 
 ## Gyro
+Are we assuming only one proximity sensor? Or do we need [id]?
 
-* when $degrees on the [ X | Y | Z ] axis {}
+* when [ < | = | > ] $degrees on the [ X | Y | Z ] axis {}
