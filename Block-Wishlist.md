@@ -21,11 +21,11 @@ This could be built on [Temporal](https://github.com/rwaldron/temporal) to defin
 
 * For [ seconds ] seconds, do { } then { }.
 
-## Servo
+## Continuous Servo
 
 * motor [ id ] goes [ direction ] at $speed
 
-## Continuous Servo
+## Servo
 
 * motor [ id ] goes to position $degrees
 
